@@ -1,1 +1,1 @@
-Welcome to the iphone-sms-backup wiki!
+Welcome to the iPhone SMS Backup wiki!
