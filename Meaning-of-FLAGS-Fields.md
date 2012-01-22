@@ -1,4 +1,3 @@
-
 Meaning of FLAGS Fields in Message Table
 ========================================
 
