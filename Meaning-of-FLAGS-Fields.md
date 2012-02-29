@@ -39,6 +39,7 @@ Figuring out the meaning of all the flags is still a *work in progress*. My own 
     Value    Binary Value            Meaning
     ------   ---------------------   -------
      12289     0011 0000 0000 0001   Received by iPhone
+      4097     0001 0000 0000 0001   Received by iPhone (unread)
      77825   1 0011 0000 0000 0001   Received (text contains email, phone, or url)
     
 ### Unknown values
