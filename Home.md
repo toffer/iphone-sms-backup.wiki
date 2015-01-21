@@ -4,9 +4,13 @@ This wiki is a collection of notes on reverse-engineering the iPhone SMS/Message
 
 Where is the SMS/Messages Database Located
 ------------------------------------------
-The backup sqlite db file is located
+The backup sqlite db file in OS X is located
 
-    ~/Library/Application Support/MobileSync/Backup/<phone ID>
+    ~/Library/Application Support/MobileSync/Backup/<phone ID>/
+
+The backup sqlite db file in Windows Vista/7/8/8.1 is located
+
+    C:\Users\<user name>\AppData\Roaming\Apple Computer\MobileSync\Backup\<phone ID>\
     
 and is named `3d0d7e5fb2ce288813306e4d4636395e047a3d28`.
 
